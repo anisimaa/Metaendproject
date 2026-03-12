@@ -1,0 +1,185 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-image: url('./background.jpg'); /* Laita kuva public-kansioon */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+}
+
+/* Lisää hieman kontrastia contentille */
+main {
+  padding: 2rem;
+  backdrop-filter: brightness(0.85); /* himmentää taustaa hieman */
+ background-blend-mode: darken;
+background-color: rgba(0,0,0,0.4); 
+}
+
+/* About Section */
+#about {
+  max-width: 520px;        
+  margin: 3rem auto;         
+  padding: 1.5rem;
+  background-color: #43714e; 
+  border-radius: 12px;        
+  box-shadow: 0 4px 12px rgba(15, 30, 16, 0.516);       
+
+}
+
+#about h2 {
+  font-size: 2rem;
+  color: #ffffff;
+  margin-bottom: 1rem;
+  font-family: 'Georgia', serif; 
+}
+
+#about p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #dcdcdc;
+  font-family: 'Arial', sans-serif;
+}
+
+/*booking section*/
+
+#book {
+  padding: 2rem;
+  background-color: #f9f9f9;
+  max-width: 500px;
+  margin: 2rem auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Otsikko */
+#book h2 {
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+/* Lomake grid */
+#book form {
+  display: grid;
+  gap: 1rem;
+}
+
+/* Labelit */
+#book label {
+  font-weight: 500;
+  color: #555;
+}
+
+/* Input ja select */
+#book input[type="date"],
+#book input[type="number"],
+#book select {
+  padding: 0.5rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+/* Submit-nappi */
+#book input[type="submit"] {
+  padding: 0.7rem;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#book input[type="submit"]:hover {
+  background-color: #43714e;
+}
+
+/* Submit-nappi */
+#book input[type="submit"] {
+  padding: 0.7rem;
+  border: none;
+  border-radius: 8px; 
+  background-color: #43714e; 
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover-efekti */
+#book input[type="submit"]:hover {
+  background-color: #29432e;
+  transform: translateY(-2px);
+}
+
+/* Aktiivinen/klikattaessa */
+#book input[type="submit"]:active {
+  background-color: #1e7e34; 
+  transform: translateY(0);
+}
+
+/* Overlay */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* Popup box */
+.popup {
+  background: white;
+  padding: 1.5rem 2rem;
+  border-radius: 10px;
+  max-width: 350px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Success / error colors */
+.popup.success p {
+  color: rgb(0, 0, 0);
+}
+
+.popup.error p {
+  color: rgb(0, 0, 0);
+}
+
+/* Close button */
+.popup button {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: #28a745;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.popup.error button {
+  background: #5f2127;
+}
+
+.popup button:hover {
+  opacity: 0.9;
+}
+
+/* Responsiivisuus */
+@media (max-width: 400px) {
+  #book {
+    padding: 1rem;
+    margin: 1rem;
+  }
+}
